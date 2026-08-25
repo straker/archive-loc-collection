@@ -36,7 +36,7 @@
     "commander": "^12.1.0",
     "html-prettify": "^1.0.7",
     "playwright": "^1.48.2",
-    "xlsx": "^0.18.5"
+    "xlsx": "npm:@stackline/xlsx@^1.0.6"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.1.0",
